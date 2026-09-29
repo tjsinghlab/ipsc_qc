@@ -6,7 +6,7 @@ task star {
         File fastq1
         File? fastq2
         String prefix
-        File star_index
+        String star_index
 
         # STAR options
         Int? outFilterMultimapNmax
